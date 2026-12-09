@@ -10,17 +10,21 @@
 
 ## (b) Tangkapan Layar Responsif (Ponsel & Tablet)
 
-### 1. Halaman Daftar — Ponsel (< 600 dp)
-![Daftar Ponsel](screenshots/daftar_ponsel.png)
+### 1. Halaman Daftar — Ponsel
+<img width="714" height="1599" alt="WhatsApp Image 2026-12-09 at 08 19 06 (1)" src="https://github.com/user-attachments/assets/78f632a3-e8cf-40bf-a4ab-2dac04931cc8" />
 
-### 2. Halaman Detail — Ponsel (< 700 dp)
-![Detail Ponsel](screenshots/detail_ponsel.png)
 
-### 3. Halaman Daftar — Tablet / Layar Lebar (>= 840 dp)
-![Daftar Tablet](screenshots/daftar_tablet.png)
+### 2. Halaman Detail — Ponsel 
+<img width="720" height="1612" alt="WhatsApp Image 2026-12-09 at 08 19 06" src="https://github.com/user-attachments/assets/aa9ffe7a-b883-417f-a92d-bda81d6b7945" />
+
+
+### 3. Halaman Daftar — Tablet / Layar Lebar 
+<img width="2752" height="2064" alt="localhost_59522_(iPad Pro 13) (1)" src="https://github.com/user-attachments/assets/19564dff-60f9-4565-948f-70f49f5dbe40" />
+
 
 ### 4. Halaman Detail — Tablet / Layar Lebar (>= 700 dp)
-![Detail Tablet](screenshots/detail_tablet.png)
+<img width="2752" height="2064" alt="localhost_59522_(iPad Pro 13) (2)" src="https://github.com/user-attachments/assets/b16e517e-272b-484f-9866-222d293f59db" />
+
 
 ---
 
